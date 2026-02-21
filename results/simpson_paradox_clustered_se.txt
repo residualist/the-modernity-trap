@@ -1,0 +1,20 @@
+SIMPSON'S PARADOX VERIFICATION WITH CLUSTERED STANDARD ERRORS
+================================================================================
+
+POOLED OLS (Structural/Cross-Sectional):
+--------------------------------------------------------------------------------
+Democracy: -0.155698 (SE=0.346791, p=0.653456)
+Education: -0.012594 (SE=0.002700, p=0.000003)
+R²: 0.6930
+N: 2,989 observations, 161 clusters
+
+TWO-WAY FE (Temporal/Within-Country):
+--------------------------------------------------------------------------------
+Democracy: 0.130522 (SE=0.257131, p=0.611728)
+Education: 0.004834 (SE=0.001956, p=0.013437)
+R²: 0.9729
+N: 2,989 observations, 161 clusters
+
+SIMPSON'S PARADOX:
+--------------------------------------------------------------------------------
+Education sign reversal: YES

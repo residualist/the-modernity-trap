@@ -1,0 +1,108 @@
+================================================================================
+TABLE 2 DIAGNOSTICS
+================================================================================
+
+CLUSTER DIAGNOSTICS
+--------------------------------------------------------------------------------
+Number of clusters (countries): 161
+Total observations: 2,989
+Mean observations per cluster: 18.57
+Median observations per cluster: 21.00
+Min observations per cluster: 2
+Max observations per cluster: 34
+Clusters with <5 observations: 8
+Clusters with <10 observations: 28
+
+================================================================================
+MODEL 1 DIAGNOSTICS
+================================================================================
+
+R-squared (clustered): 0.2257
+R-squared (HC1): 0.2257
+
+Durbin-Watson statistic: 0.1365
+  → Evidence of positive autocorrelation
+
+KEY VARIABLES: Clustered vs HC1
+--------------------------------------------------------------------------------
+Variable                       Coef         SE (C)       SE (H)       P (C)      P (H)      Status         
+--------------------------------------------------------------------------------
+v2x_libdem                         -2.8378      0.3294      0.0821    0.0000    0.0000 robust          [+301%]
+
+================================================================================
+MODEL 2 DIAGNOSTICS
+================================================================================
+
+R-squared (clustered): 0.6262
+R-squared (HC1): 0.6262
+
+Durbin-Watson statistic: 0.1594
+  → Evidence of positive autocorrelation
+
+KEY VARIABLES: Clustered vs HC1
+--------------------------------------------------------------------------------
+Variable                       Coef         SE (C)       SE (H)       P (C)      P (H)      Status         
+--------------------------------------------------------------------------------
+v2x_libdem                         -0.3311      0.3977      0.0916    0.4051    0.0003 fragile         [+334%]
+
+================================================================================
+MODEL 3 DIAGNOSTICS
+================================================================================
+
+R-squared (clustered): 0.6930
+R-squared (HC1): 0.6930
+
+Durbin-Watson statistic: 0.1642
+  → Evidence of positive autocorrelation
+
+KEY VARIABLES: Clustered vs HC1
+--------------------------------------------------------------------------------
+Variable                       Coef         SE (C)       SE (H)       P (C)      P (H)      Status         
+--------------------------------------------------------------------------------
+v2x_libdem                         -0.1557      0.3468      0.0843    0.6535    0.0646 failed          [+312%]
+
+Variance Inflation Factors (VIF):
+  v2x_libdem: 1.73
+
+================================================================================
+MODEL 4 DIAGNOSTICS
+================================================================================
+
+R-squared (clustered): 0.6585
+R-squared (HC1): 0.6585
+
+Durbin-Watson statistic: 0.1519
+  → Evidence of positive autocorrelation
+
+KEY VARIABLES: Clustered vs HC1
+--------------------------------------------------------------------------------
+Variable                       Coef         SE (C)       SE (H)       P (C)      P (H)      Status         
+--------------------------------------------------------------------------------
+v2x_libdem                         -0.4320      0.3382      0.0833    0.2015    0.0000 fragile         [+306%]
+modernity_index                    -0.6778      0.0665      0.0162    0.0000    0.0000 robust          [+309%]
+
+Variance Inflation Factors (VIF):
+  v2x_libdem: 1.65
+  modernity_index: 1.89
+
+================================================================================
+MODEL 5 DIAGNOSTICS
+================================================================================
+
+R-squared (clustered): 0.6563
+R-squared (HC1): 0.6563
+
+Durbin-Watson statistic: 0.1447
+  → Evidence of positive autocorrelation
+
+KEY VARIABLES: Clustered vs HC1
+--------------------------------------------------------------------------------
+Variable                       Coef         SE (C)       SE (H)       P (C)      P (H)      Status         
+--------------------------------------------------------------------------------
+v2x_libdem                         -0.6080      0.4012      0.1008    0.1296    0.0000 fragile         [+298%]
+modernity_index                    -0.8714      0.1058      0.0261    0.0000    0.0000 robust          [+306%]
+v2x_libdem:modernity_index          0.4796      0.2065      0.0543    0.0202    0.0000 robust          [+280%]
+
+Variance Inflation Factors (VIF):
+  v2x_libdem: 1.84
+  modernity_index: 4.35

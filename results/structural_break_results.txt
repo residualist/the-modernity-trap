@@ -1,0 +1,131 @@
+================================================================================
+STRUCTURAL BREAK TEST: 2010 REVERSAL VERIFICATION
+================================================================================
+
+FILTER CRITERIA:
+--------------------------------------------------------------------------------
+Democracy (v2x_libdem) >= 0.7
+Log GDP >= 10.0 (roughly >$22k PPP)
+TFR not missing
+
+================================================================================
+METHOD 1: AGGREGATE PEAK ANALYSIS
+================================================================================
+
+Peak Year: 1990
+Peak Mean TFR: 1.7468
+
+Mean TFR by Selected Years:
+----------------------------------------
+  2000: 1.5901 (N=27 countries)
+  2005: 1.5646 (N=32 countries)
+  2010: 1.7012 (N=33 countries)
+  2015: 1.6179 (N=34 countries)
+  2020: 1.4888 (N=31 countries)
+  2023: 1.3901 (N=30 countries)
+
+================================================================================
+METHOD 2: INDIVIDUAL COUNTRY PEAK YEARS (2000-2020)
+================================================================================
+
+Total countries analyzed: 37
+Median Peak Year: 2009
+Mean Peak Year: 2010.27
+
+The typical wealthy democracy peaked in 2009.
+
+Peak Year Distribution:
+----------------------------------------
+  2000: 3 countries
+  2004: 1 countries
+  2007: 1 countries
+  2008: 10 countries
+  2009: 4 countries
+  2010: 6 countries
+  2012: 1 countries
+  2014: 1 countries
+  2015: 3 countries
+  2016: 3 countries
+  2017: 2 countries
+  2020: 2 countries
+
+================================================================================
+METHOD 3: STRUCTURAL BREAK TEST (CHOW TEST LOGIC)
+================================================================================
+
+================================================================================
+Break Year: 2008
+================================================================================
+
+Model: tfr ~ year + post_2008 + (year * post_2008)
+N observations: 1,014
+R-squared: 0.0684
+
+Chow Test Results:
+  F-statistic: 24.7265
+  Prob(F-statistic): 0.000000
+  Degrees of Freedom: Model=3, Residual=1010
+  [RESULT] Chow Test F-statistic: 24.73 (p < 0.001).
+
+Coefficients:
+  Pre-2008 slope (year): -0.007410 (p=0.0007)
+  Post-2008 level shift (post_break): 22.479380 (p=0.0006)
+  Post-2008 slope change (year_post): -0.011108 (p=0.0006)
+  Post-2008 total slope: -0.018518
+
+[OK] Significant structural break detected (p=0.0006)
+
+================================================================================
+Break Year: 2010
+================================================================================
+
+Model: tfr ~ year + post_2010 + (year * post_2010)
+N observations: 1,014
+R-squared: 0.0558
+
+Chow Test Results:
+  F-statistic: 19.8824
+  Prob(F-statistic): 0.000000
+  Degrees of Freedom: Model=3, Residual=1010
+  [RESULT] Chow Test F-statistic: 19.88 (p < 0.001).
+
+Coefficients:
+  Pre-2010 slope (year): -0.003002 (p=0.1060)
+  Post-2010 level shift (post_break): 34.289757 (p=0.0000)
+  Post-2010 slope change (year_post): -0.017008 (p=0.0000)
+  Post-2010 total slope: -0.020010
+
+[OK] Significant structural break detected (p=0.0000)
+
+================================================================================
+Break Year: 2012
+================================================================================
+
+Model: tfr ~ year + post_2012 + (year * post_2012)
+N observations: 1,014
+R-squared: 0.0517
+
+Chow Test Results:
+  F-statistic: 18.3399
+  Prob(F-statistic): 0.000000
+  Degrees of Freedom: Model=3, Residual=1010
+  [RESULT] Chow Test F-statistic: 18.34 (p < 0.001).
+
+Coefficients:
+  Pre-2012 slope (year): -0.001063 (p=0.5072)
+  Post-2012 level shift (post_break): 41.009768 (p=0.0000)
+  Post-2012 slope change (year_post): -0.020357 (p=0.0000)
+  Post-2012 total slope: -0.021421
+
+[OK] Significant structural break detected (p=0.0000)
+
+
+================================================================================
+SUMMARY
+================================================================================
+
+Aggregate Peak Year: 1990
+Median Country Peak Year: 2009
+Mean Country Peak Year: 2010.27
+
+[~] The 2010 reversal claim is approximately supported (within 2 years).
