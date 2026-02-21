@@ -2,7 +2,6 @@
 
 **Paper:** The Modernity Trap: Structural Constraints on Fertility in Wealthy Democracies  
 **Author:** Victor Slätis, M.Sc.  
-**Version:** V22
 
 ## Overview
 
