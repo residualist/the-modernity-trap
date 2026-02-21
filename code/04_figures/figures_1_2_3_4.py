@@ -742,10 +742,10 @@ def main():
     print("=" * 80)
     print(f"\nAll figures regenerated with N={len(df):,}")
     print("\nFigures saved (in manuscript order):")
-  print("  - figures/Figure_1_TFR_Trends.png (The Hook)")
-  print("  - figures/Figure_2_Scope_Justification.png (The Methods Defense)")
-  print("  - figures/Figure_3_Trilemma_Scatter.png (The Results)")
-  print("  - figures/Figure_4_Interaction_Cushion_Empirical.png (The Mechanism - Empirical)")
+    print("  - figures/Figure_1_TFR_Trends.png (The Hook)")
+    print("  - figures/Figure_2_Scope_Justification.png (The Methods Defense)")
+    print("  - figures/Figure_3_Trilemma_Scatter.png (The Results)")
+    print("  - figures/Figure_4_Interaction_Cushion_Empirical.png (The Mechanism - Empirical)")
 
 
 if __name__ == "__main__":

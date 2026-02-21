@@ -1,0 +1,211 @@
+\documentclass[12pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{setspace}
+\doublespacing
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{booktabs}
+\usepackage{makecell}
+\usepackage{amsmath}
+\usepackage{caption}
+
+\title{Supplementary Appendix: The Modernity Trap}
+\author{Victor Sl\"atis, M.Sc.}
+\date{February 2026}
+
+% Ensures Table S1, S2, etc. numbering
+\renewcommand{\thetable}{S\arabic{table}}
+\setcounter{table}{0}
+
+\begin{document}
+\maketitle
+
+\section{Supplementary Tables}
+
+\subsection{Table S1: Formal Tests for Non-Linearity (J-Curve Hypothesis)}
+\begin{table}[htbp]
+\centering
+\caption{Formal Tests for Non-Linearity (J-Curve Hypothesis)}
+\label{tab:s1}
+\begin{tabular}{lcc}
+\toprule
+Variable & Model A (Democracy J-Curve) & Model B (Modernity J-Curve) \\
+\midrule
+Liberal Democracy (Linear) & \makecell{$-2.08$\\(1.21)} & \makecell{$-0.44$\\(0.28)} \\
+Liberal Democracy (Squared) & \makecell{1.96\\(1.22)} & -- \\
+Modernity Index (Linear) & \makecell{$-0.70^{***}$\\(0.068)} & \makecell{$-0.64^{***}$\\(0.057)} \\
+Modernity Index (Squared) & -- & \makecell{$0.21^{***}$\\(0.028)} \\
+Female Labor Force & \makecell{0.008\\(0.006)} & \makecell{$-0.006$\\(0.006)} \\
+\midrule
+Controls & Year FE & Year FE \\
+$R^2$ & 0.656 & 0.729 \\
+Observations ($N$) & 2,989 & 2,989 \\
+\bottomrule
+\end{tabular}
+\\[0.5em]
+\footnotesize
+\textit{Note:} Standard errors in parentheses. $^{*} p < 0.05$, $^{**} p < 0.01$, $^{***} p < 0.001$. All models use cluster-robust standard errors (by country, $N=161$ clusters).
+\end{table}
+
+\newpage
+\subsection{Table S2: Convergence and Stationarity Statistics (Modern Regime Cluster)}
+\begin{table}[htbp]
+\centering
+\caption{Convergence and Stationarity Statistics (Modern Regime Cluster)}
+\label{tab:s2}
+\small
+\begin{tabular}{llccp{6cm}}
+\toprule
+Test & Statistic & Value & $p$-Value & Interpretation \\
+\midrule
+$\sigma$-Convergence & Slope ($\beta_{\text{var}}$) & $-0.0014$ & $< 0.001$ & Converging: Variance is shrinking over time ($R^2 = 0.62$). \\
+Stationarity (ADF) & Test Statistic & $-0.25$ & 0.93 & Non-Stationary: The series is a trend, not a stable equilibrium. \\
+\bottomrule
+\end{tabular}
+\\[0.5em]
+\footnotesize
+\textit{Note:} Variance compression statistics calculated on the standard sample as defined in Section 3.2.
+\end{table}
+
+\newpage 
+\subsection{Table S3: Robustness Check (Wittgenstein Centre Data)}
+\begin{table}[htbp]
+\centering
+\caption{Robustness Check (Wittgenstein Centre Data) --- Dependent Variable: Total Fertility Rate}
+\label{tab:s3}
+\small
+\begin{tabular}{lccccc}
+\toprule
+Variable & Model 1 & Model 2 & Model 3 & Model 4 & Model 5 \\
+& (Naive) & (Wealth) & (Latent Driver) & (Modernity Index) & (Cushion/Interaction) \\
+\midrule
+Intercept & \makecell{$4.299^{***}$\\(0.203)} & \makecell{$12.237^{***}$\\(0.644)} & \makecell{$11.074^{***}$\\(1.023)} & \makecell{$3.426^{***}$\\(0.267)} & \makecell{$3.707^{***}$\\(0.170)} \\
+Liberal Democracy & \makecell{$-3.050^{***}$\\(0.301)} & \makecell{$-0.703^{*}$\\(0.324)} & \makecell{$-0.678^{*}$\\(0.326)} & \makecell{$-0.867^{**}$\\(0.321)} & \makecell{$-1.122^{**}$\\(0.360)} \\
+Log GDP & --- & \makecell{$-0.959^{***}$\\(0.077)} & \makecell{$-0.827^{***}$\\(0.122)} & --- & --- \\
+Female Tertiary Education & --- & --- & \makecell{$-0.029^{**}$\\(0.009)} & --- & --- \\
+Modernity Index & --- & --- & --- & \makecell{$-0.683^{***}$\\(0.059)} & \makecell{$-0.928^{***}$\\(0.098)} \\
+Democracy $\times$ Modernity & --- & --- & --- & --- & \makecell{$0.582^{**}$\\(0.185)} \\
+Urbanization & --- & --- & \makecell{0.004\\(0.005)} & --- & --- \\
+Female Labor Force & --- & --- & \makecell{0.008\\(0.005)} & \makecell{0.007\\(0.006)} & --- \\
+Year Fixed Effects & --- & --- & Yes & Yes & Yes \\
+\midrule
+$R^2$ & 0.254 & 0.607 & 0.632 & 0.594 & 0.606 \\
+Observations ($N$) & 5,589 & 5,589 & 5,589 & 5,589 & 5,589 \\
+Clusters (Countries) & 167 & 167 & 167 & 167 & 167 \\
+\bottomrule
+\end{tabular}
+\\[0.5em]
+\footnotesize
+\textit{Note:} Standard errors clustered by country. Comparison with Table 2A (World Bank data): democracy non-significant in Models 4--5 with $N=2{,}989$ but significant with $N=5{,}589$, likely reflecting increased statistical power. Interaction effect robust across both specifications ($p=0.020$ vs.\ $p=0.002$). $^{*} p < 0.05$, $^{**} p < 0.01$, $^{***} p < 0.001$.
+\end{table}
+
+\newpage
+\subsection{Table S4: Interaction Effects on Total Fertility Rate with Petro-State Controls}
+\begin{table}[htbp]
+\centering
+\caption{Interaction Effects on Total Fertility Rate with Petro-State Controls}
+\label{tab:s4}
+\begin{tabular}{lcc}
+\toprule
+Variable & Coefficient (SE) & $p$-Value \\
+\midrule
+Liberal Democracy & \makecell{$-0.12$\\(0.40)} & 0.765 \\
+Modernity Index (PCA) & \makecell{$-1.07^{***}$\\(0.10)} & $< 0.001$ \\
+Interaction (Dem $\times$ Modernity) & \makecell{$0.70^{***}$\\(0.20)} & $< 0.001$ \\
+Petro-State Dummy & \makecell{$1.50^{***}$\\(0.32)} & $< 0.001$ \\
+\midrule
+$R^2$ & 0.682 & \\
+Observations ($N$) & 2,989 & \\
+Clusters (Countries) & 161 & \\
+\bottomrule
+\end{tabular}
+\\[0.5em]
+\footnotesize
+\textit{Note:} Standard errors clustered by country ($N=161$ clusters) to account for within-country correlation over time. Year fixed effects included. The Petro-State dummy includes Bahrain, Gabon, Equatorial Guinea, Kuwait, Oman, Qatar, Russia, Saudi Arabia, and the United Arab Emirates. $^{*} p < 0.05$, $^{**} p < 0.01$, $^{***} p < 0.001$.
+\end{table}
+
+\newpage
+\subsection{Table S5: Country-Level Predictions from Model 5 (2023)}
+\begin{table}[htbp]
+\centering
+\caption{Country-Level Predictions from Model 5 (2023)}
+\label{tab:s5}
+\small
+\begin{tabular}{lrrrrr}
+\toprule
+Country & Democracy & Modernity (SD) & Predicted TFR & Actual TFR & Residual \\
+\midrule
+Australia & 0.80 & 1.82 & 0.81 & 1.50 & 0.69 \\
+Czechia & 0.80 & 1.00 & 1.44 & 1.45 & 0.01 \\
+Finland & 0.82 & 1.56 & 1.03 & 1.26 & 0.23 \\
+France & 0.81 & 1.18 & 1.31 & 1.66 & 0.35 \\
+Germany & 0.81 & 1.29 & 1.22 & 1.39 & 0.17 \\
+Greece & 0.58 & 2.00 & 0.47 & 1.32 & 0.85 \\
+Hungary & 0.32 & 0.77 & 1.64 & 1.51 & $-0.13$ \\
+Israel & 0.63 & 1.18 & 1.25 & 2.85 & 1.60 \\
+Japan & 0.74 & 1.17 & 1.30 & 1.20 & $-0.10$ \\
+South Africa & 0.60 & $-0.02$ & 2.37 & 2.22 & $-0.15$ \\
+South Korea & 0.63 & 1.41 & 1.05 & 0.72 & $-0.33$ \\
+Switzerland & 0.84 & 1.39 & 1.16 & 1.33 & 0.17 \\
+United Kingdom & 0.77 & 1.37 & 1.14 & 1.56 & 0.42 \\
+\bottomrule
+\end{tabular}
+\\[0.5em]
+\footnotesize
+\textit{Note:} Predictions from Model 5 (Table 2A). Modernity Index in standard deviations above sample mean. Year fixed effect for 2023 included in all predictions.
+\end{table}
+
+\newpage
+\subsection{Table S6: Autocorrelation Robustness (Annual vs.\ 5-Year Averages)}
+\begin{table}[htbp]
+\centering
+\caption{Autocorrelation Robustness (Annual vs.\ 5-Year Averages)}
+\label{tab:s6}
+\small
+\begin{tabular}{llcccccc}
+\toprule
+Variable & Model & \makecell{Annual Coef\\(SE)} & Annual $p$ & Annual DW & \makecell{5-Year Coef\\(SE)} & 5-Year $p$ & 5-Year DW \\
+\midrule
+\multicolumn{8}{l}{\textit{Model 4}} \\
+Liberal Democracy & 4 & \makecell{$-0.432$\\(0.338)} & 0.2015 & 0.135 & \makecell{$-0.553$\\(0.364)} & 0.1284 & 0.428 \\
+Modernity Index & 4 & \makecell{$-0.678^{***}$\\(0.066)} & 0.0000 & 0.135 & \makecell{$-0.714^{***}$\\(0.067)} & 0.0000 & 0.428 \\
+Israel $\times$ Modernity & 4 & \makecell{$0.840^{***}$\\(0.050)} & 0.0000 & 0.135 & \makecell{$0.767^{***}$\\(0.049)} & 0.0000 & 0.428 \\
+Female Labor Force & 4 & \makecell{0.008\\(0.006)} & 0.1637 & 0.135 & \makecell{0.008\\(0.006)} & 0.1688 & 0.428 \\
+\midrule
+\multicolumn{8}{l}{\textit{Model 5}} \\
+Liberal Democracy & 5 & \makecell{$-0.608$\\(0.401)} & 0.1296 & 0.134 & \makecell{$-0.783$\\(0.435)} & 0.0719 & 0.423 \\
+Modernity Index & 5 & \makecell{$-0.871^{***}$\\(0.106)} & 0.0000 & 0.134 & \makecell{$-0.911^{***}$\\(0.106)} & 0.0000 & 0.423 \\
+Democracy $\times$ Modernity & 5 & \makecell{$0.480^{*}$\\(0.207)} & 0.0202 & 0.134 & \makecell{$0.490^{*}$\\(0.216)} & 0.0235 & 0.423 \\
+\bottomrule
+\end{tabular}
+\\[0.5em]
+\footnotesize
+\textit{Note:} Annual data: $N = 2{,}989$ observations. 5-year data: $N = 798$ country-period observations. Data collapsed to non-overlapping 5-year averages (1990--1994, 1995--1999, \ldots, 2020--2023). The Modernity Index was reconstructed via PCA on the collapsed data to ensure proper standardization. Standard errors are clustered by country in both specifications to ensure comparability. The Durbin-Watson (DW) statistic improves from $\sim$0.14 to $\sim$0.43 in the 5-year specification. The interaction term remains significant ($p=0.024$) even with the reduced effective sample size. $^{*} p < 0.05$, $^{**} p < 0.01$, $^{***} p < 0.001$.
+\end{table}
+
+\newpage
+\subsection{Table S7: Correlation Matrix ($N = 2{,}989$)}
+\begin{table}[htbp]
+\centering
+\caption{Correlation Matrix}
+\label{tab:s7}
+\small
+\begin{tabular}{lccccccc}
+\toprule
+ & TFR & Democracy & Log GDP & Fem Edu & Urban & Fem LFP & Modernity \\
+\midrule
+TFR & 1.00 & & & & & & \\
+Democracy & $-0.48$ & 1.00 & & & & & \\
+Log GDP & $-0.79$ & 0.55 & 1.00 & & & & \\
+Fem Edu & $-0.72$ & 0.57 & 0.79 & 1.00 & & & \\
+Urban & $-0.65$ & 0.43 & 0.83 & 0.70 & 1.00 & & \\
+Fem LFP & 0.18 & 0.16 & $-0.15$ & $-0.01$ & $-0.24$ & 1.00 & \\
+Modernity & $-0.78$ & 0.56 & 0.95 & 0.90 & 0.92 & $-0.15$ & 1.00 \\
+\bottomrule
+\end{tabular}
+\\[0.5em]
+\footnotesize
+\textit{Note:} Pearson correlations. Bold in original indicates $|r| \geq 0.50$. Modernity Index is the first principal component of Log GDP, Urbanization, and Female Tertiary Education (84.8\% variance explained).
+\end{table}
+
+\end{document}
